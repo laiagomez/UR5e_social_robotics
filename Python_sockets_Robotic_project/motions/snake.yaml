@@ -1,0 +1,62 @@
+sequence_name: snake
+steps:
+  - name: init
+    motion: moveJ
+    joints_deg: [-60, -65, -100, 170, -60, 0]
+    acceleration: 1.2
+    velocity: 0.5
+    time: 4.0
+    blend: 0.0
+
+  - name: snake_1
+    motion: moveL
+    target_xyz_mm: [-260, -270, 300]
+    target_rpy_deg: [90, 0, -10]
+    acceleration: 0.5
+    velocity: 0.15
+    time: 3.0
+    blend: 0.0
+
+  - name: snake_2
+    motion: moveL
+    target_xyz_mm: [-280, -330, 300]
+    target_rpy_deg: [90, 0, 10]
+    acceleration: 0.5
+    velocity: 0.15
+    time: 1.0
+    blend: 0.0
+
+  - name: snake_3
+    motion: moveL
+    target_xyz_mm: [-310, -270, 300]
+    target_rpy_deg: [90, 0, -10]
+    acceleration: 0.5
+    velocity: 0.15
+    time: 1.0
+    blend: 0.0
+
+  - name: snake_4
+    motion: moveL
+    target_xyz_mm: [-330, -330, 300]
+    target_rpy_deg: [90, 0, 10]
+    acceleration: 0.5
+    velocity: 0.15
+    time: 1.0
+    blend: 0.0
+
+  - name: greeting_pose
+    motion: moveL
+    target_xyz_mm: [-300, -300, 300]
+    target_rpy_deg: [90, 0, 0]
+    acceleration: 0.5
+    velocity: 0.1
+    time: 1.0
+    blend: 0.0
+
+  - name: init
+    motion: moveJ
+    joints_deg: [-60, -65, -100, 170, -60, 0]
+    acceleration: 1.2
+    velocity: 0.5
+    time: 4.0
+    blend: 0.0
