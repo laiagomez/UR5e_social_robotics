@@ -1,0 +1,54 @@
+common:
+  execute: true
+  group_name: ur_manipulator
+  ik_link: tool0
+  target_frame: table
+  planning_frame: base_link
+  ik_timeout_sec: 1.0
+  print_joints: true
+
+steps:
+  - name: home_start
+    target_xyz: [0, -400, 500]
+    target_rpy: [90, 0, 0]
+    seed_from_joint_states: false
+    seed_joints: [-60, -60, -100, 170, -60, 0]
+    duration: 4.0
+    sleep_after: 1.0
+  - name: snake_1
+    target_xyz: [-260, -270, 300]
+    target_rpy: [90, 0, -10]
+    seed_from_joint_states: true
+    duration: 3.0
+    sleep_after: 0.5
+  - name: snake_2
+    target_xyz: [-280, -330, 300]
+    target_rpy: [90, 0, 10]
+    seed_from_joint_states: true
+    duration: 1.0
+    sleep_after: 0.5
+  - name: snake_3
+    target_xyz: [-310, -270, 300]
+    target_rpy: [90, 0, -10]
+    seed_from_joint_states: true
+    duration: 1.0
+    sleep_after: 0.5
+  - name: snake_4
+    target_xyz: [-330, -330, 300]
+    target_rpy: [90, 0, 10]
+    seed_from_joint_states: true
+    duration: 1.0
+    sleep_after: 0.5
+  - name: greeting_pose
+    target_xyz: [-300, -300, 300]
+    target_rpy: [90, 0, 0]
+    seed_from_joint_states: true
+    duration: 1.0
+    sleep_after: 0.5
+  - name: home_end
+    target_xyz: [0, -400, 500]
+    target_rpy: [90, 0, 0]
+    seed_from_joint_states: false
+    seed_joints: [-60, -60, -100, 170, -60, 0]
+    duration: 4.0
+    sleep_after: 1.0
